@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hevel Apps</title>
+<meta name="description" content="Aplicativos da Hevel Apps: Pass50+, cofre de senhas para celular.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root { --bg: #F3F5F8; --surface: #FFFFFF; --text: #1F2933; --soft: #515C6B; --line: #DDE2E9; --primary: #0F4C81; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0F141A; --surface: #1A2129; --text: #E6EAEF; --soft: #AEB8C4; --line: #2C3641; --primary: #9CC7F5; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 1.25rem/1.55 Roboto, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 3.5rem 1.25rem; }
+  h1, h2, p { margin: 0; }
+  h1 { font-size: clamp(2.1rem, 1.5rem + 2.8vw, 3rem); line-height: 1.12; letter-spacing: -0.02em; font-weight: 600; }
+  h2 { font-size: 1.5rem; line-height: 1.3; font-weight: 600; }
+  .app { display: flex; align-items: center; gap: 1.25rem; margin-top: 2.5rem; padding: 1.5rem; background: var(--surface); border: 1px solid var(--line); border-radius: 1.25rem; color: inherit; text-decoration: none; }
+  .app img { width: 4.5rem; height: 4.5rem; border-radius: 1rem; flex: none; }
+  .app h2 { color: var(--primary); text-decoration: underline; text-underline-offset: 0.18em; }
+  .app p { color: var(--soft); }
+  footer { margin-top: 3rem; }
+  footer a { display: inline-flex; align-items: center; min-height: 3.75rem; color: var(--primary); text-underline-offset: 0.18em; overflow-wrap: anywhere; }
+  a:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <main>
+    <h1>Hevel Apps</h1>
+    <a class="app" href="/pass50/">
+      <img src="pass50.png" alt="" width="72" height="72">
+      <div>
+        <h2>Pass50+</h2>
+        <p>Cofre de senhas para celular, com letras e botões grandes.</p>
+      </div>
+    </a>
+  </main>
+  <footer><a href="mailto:abelangelodev@gmail.com">abelangelodev@gmail.com</a></footer>
+</div>
+</body>
+</html>
